@@ -14,6 +14,15 @@ def executavel_automacao(lista_pastas, arquivo_saida="E-mails.xlsx"):
         pagina = navegador.pages[0]                             #Ao abrir sempre abre a página já aberta anteriormente
         pagina.goto("https://outlook.live.com/mail/")           # Indica qual site deve ir após abrir a página 
 
+        #Pega o nome da primeira pasta definida para utilizar como âncora para evitar a quebra do código.
+        primeira_pasta = lista_pastas[0]
+
+        #Ancora para verificar se a pasta está disponível para continuar a automação.
+        pasta_ancora = pagina.get_by_role("treeitem").filter(has_text=primeira_pasta)
+        
+        #O código fica congelado enquanto a pasta não aparecer na tela.
+        pasta_ancora.wait_for(state="visible", timeout=0)
+
         #for percorre cada pasta que esteja dentro do vetor "Lista_pastas"
         for nome in lista_pastas:
             total_chaves = 0
