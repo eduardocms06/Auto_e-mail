@@ -1,0 +1,14 @@
+#Ignora ambientes virtuais
+.venv/
+.env/
+venv/
+env/
+#Ignora arquivos de cache do python
+__pycache__/
+*.pyc
+#Ignora o relatório em Excel gerado.
+*.xlsx
+#Ignora as pastas de dados do navegador
+dados_navegador/*
+#Abre uma exceção para o arquivo .gitkeep (manter a pasta vazia de "dados_navegador no próprio git")
+!dados_navegador/.gitkeep
