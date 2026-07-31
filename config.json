@@ -1,0 +1,9 @@
+{
+    "nome_arquivo_saída": "DIGITE AQUI O NOME DO ARQUIVO.xlsx",
+    "lista_de_pastas": [
+
+        "COLOQUE O NOME DA 1º PASTA AQUI",
+        "COLOQUE O NOME DA 2º PASTA AQUI",
+        "O NOME E A QUANTIDADE DEVERÁ SER EXATAMENTE IGUAL A QUE ESTÁ NO E-MAIL DO OUTLOOK."
+    ]
+}
