@@ -71,6 +71,6 @@ playwright install chromium
 python main.py
 
 ```
-"""
+
 💡 Nota da Primeira Execução: Na primeira vez que rodar, o navegador será aberto. Você deve fazer o login na conta que será utilizada para automação no Outlook. As suas credenciais e a sessão serão salvas com segurança na pasta dados_navegador no próprio sistema. Nas execuções seguintes, o robô entrará direto na sua conta.
 """
