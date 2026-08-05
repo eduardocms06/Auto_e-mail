@@ -46,7 +46,7 @@ python -m venv .venv
 **No Linux/macOS:**
 ```bash
 #Cria o ambiente virtual
-python -m venv .venv
+python3 -m venv .venv
 
 #Ativa o ambiente virtual
 source .venv/bin/activate
