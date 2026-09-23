@@ -1,6 +1,24 @@
 # 🤖 Automação de Leitura e Consolidação de NF-e no Outlook Web (RPA)
 
-Projeto de automação robótica (RPA) desenvolvido em Python que navega por pastas personalizadas no Outlook Web, extrai Chaves de Acesso de Nota Fiscal Eletrônica (44 dígitos) do corpo das mensagens e contabiliza os anexos em formato PDF, gerando um relatório consolidado em Excel.
+Projeto de automação robótica desenvolvido em Python que navega por pastas personalizadas no Outlook Web, extrai Chaves de Acesso de Nota Fiscal Eletrônica (44 dígitos) do corpo das mensagens e contabiliza os anexos em formato PDF, gerando um relatório consolidado em Excel.
+
+## 📚 Bibliotecas e ferramentas utilizadas
+
+As seguintes ferramentas, linguagens e bibliotecas foram utilizadas no projeto.
+
+### Linguagens
+
+- ![Python](https://www.python.org) - Usada em todo o processo de automatização
+
+### Ferramentas e bibliotecas
+
+- ![JSON](https://www.json.org/json-en.html) - Usado para configuração e armazenagem de dados
+
+- ![Pandas](https://pandas.pydata.org) - Biblioteca Python que permite trabalhar com dados, geração de planilhas
+
+- ![Openpyxl](https://openpyxl.readthedocs.io/en/stable/) - Extensão para a criação dos arquivos .xlsx.
+
+- ![Playwright](https://playwright.dev) - Biblioteca Python que permite fazer automações a partir do código fonte da página, garantindo precisão na automação.
 
 ---
 
@@ -72,5 +90,18 @@ python main.py
 
 ```
 
-💡 Nota da Primeira Execução: Na primeira vez que rodar, o navegador será aberto. Você deve fazer o login na conta que será utilizada para automação no Outlook. As suas credenciais e a sessão serão salvas com segurança na pasta dados_navegador no próprio sistema. Nas execuções seguintes, o robô entrará direto na sua conta.
-"""
+```Bash
+💡 Se for primeira execução, ao começar a rodar a automação, a mesma ficará travada na página inicial do Outlook para login.
+Siga o passo a passo abaixo:
+```
+
+## ❓ O que fazer?
+
+1. Faça login com a conta que deseja fazer o filtro de notas no e-mail
+
+2. Permita pular a etapa de login para entrar
+
+3. Feche o navegador que foi aberto
+
+4. Rode novamente com o passo a passo para execução.
+
